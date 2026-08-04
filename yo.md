@@ -2,14 +2,19 @@
 
 ## Camilo Molineros Barón 😃
 
-Buenas tardes para todos, mi nombre es **Camilo**, soy médico internista con especialidad en medicina crítica y cuidado intensivo. Actualmente soy estudiante de la maestría en Epidemiología Clínica
+### Acerca de mí
+Buenas tardes para todos, mi nombre es **Camilo**, soy médico internista con especialidad en medicina crítica y cuidado intensivo. Actualmente soy estudiante de la maestría en Epidemiología Clínica. 
 
-## Áreas de interés
+### Formación académica
+- Bachiller académico (2012)
+- Médico y cirujano (2018)
+- Especialista en medicina interna (2022)
+- Especialista en medicina crítica y cuidado intensivo (2024)
 
-- Cuidado intensivo cardiovascular
+### Áreas de interés académico
+
+- Cuidado intensivo neurológico
+- Fisiología cardiovascular
+- Investigación clínica
 - Estudios de correlación y concordancia
 - Docencia universitaria
-
-## Datos sobre mí
-
-Me gusta la música y los deportes como el futbol, baloncesto y la fórmula 1.
