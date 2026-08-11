@@ -6,10 +6,12 @@
 Buenas tardes para todos, mi nombre es **Camilo**, soy médico internista con especialidad en medicina crítica y cuidado intensivo. Actualmente soy estudiante de la maestría en Epidemiología Clínica. 
 
 ### Formación académica
-- Bachiller académico (2012)
-- Médico y cirujano (2018)
-- Especialista en medicina interna (2022)
-- Especialista en medicina crítica y cuidado intensivo (2024)
+| Formación académica | Año |
+|---|---:|
+| Bachiller académico | 2012 |
+| Médico y cirujano | 2018 |
+| Especialista en medicina interna | 2022 |
+| Especialista en medicina crítica y cuidado intensivo | 2024 |
 
 ### Experiencia laboral
 >HOSPITAL UNIVERSITARIO NACIONAL DE COLOMBIA
